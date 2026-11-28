@@ -76,6 +76,15 @@ export function EmployeeCard({ employee }: EmployeeCardProps) {
                   <Phone className="h-4 w-4" />
                   <span>{employee.telephone}</span>
                 </a>
+                {employee.telephoneSecondaire && (
+                  <a
+                    href={`tel:${employee.telephoneSecondaire}`}
+                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
+                  >
+                    <Phone className="h-4 w-4" />
+                    <span>{employee.telephoneSecondaire}</span>
+                  </a>
+                )}
                 <a
                   href={`mailto:${employee.email}`}
                   className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
@@ -83,6 +92,15 @@ export function EmployeeCard({ employee }: EmployeeCardProps) {
                   <Mail className="h-4 w-4" />
                   <span className="truncate">{employee.email}</span>
                 </a>
+                {employee.emailSecondaire && (
+                  <a
+                    href={`mailto:${employee.emailSecondaire}`}
+                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
+                  >
+                    <Mail className="h-4 w-4" />
+                    <span className="truncate">{employee.emailSecondaire}</span>
+                  </a>
+                )}
               </div>
             </div>
 

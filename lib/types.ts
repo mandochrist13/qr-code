@@ -5,7 +5,9 @@ export interface Employee {
   poste: string;
   profession: string;
   telephone: string;
+  telephoneSecondaire?: string;
   email: string;
+  emailSecondaire?: string;
   entreprise: string;
   statut?: string;
   adresse?: string;

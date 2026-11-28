@@ -44,12 +44,28 @@ export function ProfileDetails({ employee }: ProfileDetailsProps) {
             href={`tel:${employee.telephone}`}
           />
         )}
+        {employee.telephoneSecondaire && (
+          <InfoRow
+            icon={Phone}
+            label="Téléphone secondaire"
+            value={employee.telephoneSecondaire}
+            href={`tel:${employee.telephoneSecondaire}`}
+          />
+        )}
         {employee.email && (
           <InfoRow
             icon={Mail}
             label="Email"
             value={employee.email}
             href={`mailto:${employee.email}`}
+          />
+        )}
+        {employee.emailSecondaire && (
+          <InfoRow
+            icon={Mail}
+            label="Email secondaire"
+            value={employee.emailSecondaire}
+            href={`mailto:${employee.emailSecondaire}`}
           />
         )}
         {employee.entreprise && (

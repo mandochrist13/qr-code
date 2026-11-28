@@ -31,7 +31,13 @@ export function generateVCard(employee: Employee): string {
     employee.entreprise ? `ORG:${escapeVCardValue(employee.entreprise)}` : null,
     employee.poste ? `TITLE:${escapeVCardValue(employee.poste)}` : null,
     employee.telephone ? `TEL;TYPE=WORK,VOICE:${escapeVCardValue(employee.telephone)}` : null,
+    employee.telephoneSecondaire
+      ? `TEL;TYPE=CELL,VOICE:${escapeVCardValue(employee.telephoneSecondaire)}`
+      : null,
     employee.email ? `EMAIL;TYPE=WORK,INTERNET:${escapeVCardValue(employee.email)}` : null,
+    employee.emailSecondaire
+      ? `EMAIL;TYPE=INTERNET:${escapeVCardValue(employee.emailSecondaire)}`
+      : null,
     employee.adresse
       ? `ADR;TYPE=WORK:;;${escapeVCardValue(employee.adresse)};;;;`
       : null,

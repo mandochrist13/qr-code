@@ -2,6 +2,19 @@ import type { Employee } from "@/lib/types";
 
 export const employees: Employee[] = [
   {
+    id: "FEG-022-EB4117D2-2026",
+    photoUrl:
+      "/images/president.png",
+    nomComplet: "Alain-Claude KOUAKOUA",
+    poste: "Président",
+    profession: "Présidence",
+    telephone: "+241 11 77 55 95",
+    telephoneSecondaire: "+241 65 99 76 76",
+    email: "ack@groupeack-ga.com",
+    emailSecondaire: "info@lafeg.ga",
+    entreprise: "Fédération des Entreprises du Gabon",
+  },
+  {
     id: "FEG-005-BEDCD5C2-2026",
     photoUrl:
       "/images/gina.png",
