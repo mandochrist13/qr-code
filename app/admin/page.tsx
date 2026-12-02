@@ -6,6 +6,7 @@ import { getAllEmployees } from "@/lib/employees";
 export const metadata = {
   title: "Administration - Cartes Professionnelles",
   description: "Gérez les cartes professionnelles de vos employés",
+  robots: { index: false, follow: false },
 };
 
 export default function AdminPage() {
@@ -13,7 +14,7 @@ export default function AdminPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Header />
+      <Header showLogout />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-8">

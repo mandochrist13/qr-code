@@ -21,12 +21,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!employee) {
     return {
       title: "Employé non trouvé",
+      robots: { index: false, follow: false },
     };
   }
 
   return {
     title: `${employee.nomComplet} - ${employee.poste}`,
     description: employee.bioCourte || `Fiche professionnelle de ${employee.nomComplet}`,
+    // La fiche reste accessible à qui scanne le QR code, mais les
+    // coordonnées ne doivent pas remonter dans les moteurs de recherche.
+    robots: { index: false, follow: false },
     openGraph: {
       title: `${employee.nomComplet} - ${employee.poste}`,
       description: employee.bioCourte || `Fiche professionnelle de ${employee.nomComplet}`,
